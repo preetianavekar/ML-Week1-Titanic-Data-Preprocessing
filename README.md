@@ -32,3 +32,8 @@ The objective is to preprocess the Titanic dataset by cleaning missing values, e
 - Week1_Assignment.ipynb
 - cleaned_titanic.csv
 - age_distribution.png
+
+
+
+
+
